@@ -1,0 +1,7 @@
+{
+  "name": "SIÊU APP VIP PRO - AUDIO MASTER",
+  "description": "Ứng dụng chuyển đổi văn bản thành giọng đọc (Dubbing) đỉnh cao với công nghệ AI, hỗ trợ mix nhạc nền và xuất video MP4.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
